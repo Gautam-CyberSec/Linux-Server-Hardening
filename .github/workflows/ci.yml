@@ -26,7 +26,7 @@ jobs:
           shellcheck -x harden.sh lib/*.sh tests/*.sh
 
       - name: shfmt
-        uses: mfinelli/setup-shfmt@v4
+        uses: mfinelli/setup-shfmt@v5
         with:
           shfmt-version: 3.13.1
 
